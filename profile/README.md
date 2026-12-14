@@ -48,6 +48,7 @@ Their responsibilities include:
 - Carry out periodic reviews to ensure that the repository is up to date.
 - Ensure that the repository remains accessible and usable for its intended audience.
 </details>
+
 ### Requesting a New Repository
 Individuals or groups wishing to create a repository within the ELIXIR Europe Training GitHub Organisation should contact the Organisation Owners in the first instance.
 
