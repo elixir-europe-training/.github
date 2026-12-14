@@ -18,6 +18,7 @@ A training resource should meet the following criteria to be eligible for hostin
 Access to the GitHub organisation and its repositories should follow the principle of least privilege (PoLP)[^3], ensuring that individuals have the permissions necessary to undertake their responsibilities without granting unnecessary administrative access.
 
 #### Organisation Owners
+<details> 
 Organisation Owners are responsible for the overall management and governance of the GitHub organisation. Organisation Owners shall include staff from ELIXIR Europe Hub and can comprise additional members of the ELIXIR Training Platform Executive Committee (ExCo). At least two individuals should hold the GitHub Owner role at all times to ensure continuity. Organisation owners will be assigned the **Owner role** in the GitHub organisation.
 
 Their responsibilities include:
@@ -32,7 +33,10 @@ Their responsibilities include:
 - Conduct periodic reviews of the organisation and its repositories.
 - Archive repositories when appropriate, following consultation with their maintainers.
 
+</details>
+
 #### Repository leads
+<details>
 Repository leads are responsible for the ongoing management and maintenance of their respective repositories. They should normally be individuals leading the development of the training resource, or individuals who have agreed to take responsibility for its continued maintenance. Repository Leads are expected to have sufficient GitHub knowledge to manage their repositories independently. At least two individuals should hold the Repository Lead role for a repository at all times to ensure continuity.
 
 Their responsibilities include:
@@ -43,7 +47,7 @@ Their responsibilities include:
 - Inform the Organisation Owners if they are no longer able to maintain the repository, and nominate a new Repository Lead that agreed to take on the role.
 - Carry out periodic reviews to ensure that the repository is up to date.
 - Ensure that the repository remains accessible and usable for its intended audience.
-
+</details>
 ### Requesting a New Repository
 Individuals or groups wishing to create a repository within the ELIXIR Europe Training GitHub Organisation should contact the Organisation Owners in the first instance.
 
